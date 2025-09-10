@@ -1,0 +1,29 @@
+/*<uniquifier>: Use a unique and descriptive class name*/
+/*<weight>: Use a value from 100 to 900*/
+
+body{
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font: weight 900px;;
+  font-style: normal;
+  margin: 0;
+  background-color: #000;
+  color: #fff;
+  overflow: hidden;
+}
+.main{
+  display: flex;
+  height: 100vh;
+
+}
+.sidebar{
+  background-color:red;
+  width: 340px;
+}
+.main-content{
+  background-color: blue;
+  flex: 1;
+}
+.music-player{
+  background-color:yellow;
+}
